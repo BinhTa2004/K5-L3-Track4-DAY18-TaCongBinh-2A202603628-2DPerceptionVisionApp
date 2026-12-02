@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShapeSort · Trợ lý thẻ hình học</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><a class="brand" href="/" aria-label="ShapeSort"><span class="logo">◒</span> ShapeSort<span class="tag">PHÒNG HỌC THỊ GIÁC</span></a><span class="online">● Xử lý ngay trên máy</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">MỖI TẤM THẺ, MỘT HÌNH KHÁM PHÁ</p><h1>Sắp xếp hình.<br><span>Thêm thời gian dạy học.</span></h1><p class="lead">Một lô ảnh, bốn loại hình. Phân loại thẻ, tổng hợp số lượng<br class="wide"> và đánh dấu những dự đoán cần bạn kiểm tra.</p></div><div class="shape-art" aria-hidden="true"><div class="art-circle"></div><div class="art-square"></div><div class="art-triangle"></div><span>✦</span></div></section>
+<div class="workspace">
+<aside>
+<section class="panel draw-panel"><div class="section-heading"><h2>Thử nét vẽ của bạn</h2><span class="step">01</span></div><p class="muted">Vẽ một hình đậm, rõ, gần giữa khung.</p><canvas id="drawing" width="280" height="230" aria-label="Khung vẽ hình học"></canvas><div class="row"><button class="button secondary" id="clear">Xóa nét</button><button class="button dark" id="classify-drawing">Phân loại nét vẽ ↗</button></div></section>
+<section class="guide"><span class="small-label">BỘ THẺ ĐƯỢC HỖ TRỢ</span><div class="legend"><span>● Tròn</span><span>■ Vuông</span><span>▲ Tam giác</span><span>★ Ngôi sao</span></div><p>Mỗi ảnh chứa đúng một hình. Bắt đầu bằng ảnh minh họa hoặc tải thẻ có nền sáng, nét tối.</p><p class="limit">Mô hình học từ ảnh tổng hợp. Ảnh trống, nhiều hình, ảnh chụp phức tạp hoặc lớp khác chưa được hỗ trợ; dự đoán tự tin vẫn có thể sai.</p></section>
+</aside>
+<section class="panel results-panel">
+<div class="section-heading"><div><p class="small-label">BÀN PHÂN LOẠI</p><h2>Những tấm thẻ của bạn <span id="total" class="pill">0</span></h2></div><button id="export" class="text-button" disabled>↓ Xuất CSV</button></div>
+<label class="dropzone" id="dropzone" for="files"><span class="upload-symbol">↥</span><strong>Thả ảnh vào đây hoặc chọn từ máy</strong><span>PNG, JPG, WEBP · Tối đa 24 ảnh/lượt · 5 MB/ảnh</span><input id="files" type="file" accept="image/png,image/jpeg,image/webp" multiple></label>
+<div class="actions"><button class="button dark" id="examples">Thử bộ ảnh minh họa <span>→</span></button><span id="status" role="status" aria-live="polite">Sẵn sàng cho lượt phân loại đầu tiên.</span></div>
+<div id="summary" class="summary" aria-label="Số lượng theo hình"><div><span>● Tròn</span><strong id="count-circle">0</strong></div><div><span>■ Vuông</span><strong id="count-square">0</strong></div><div><span>▲ Tam giác</span><strong id="count-triangle">0</strong></div><div><span>★ Ngôi sao</span><strong id="count-star">0</strong></div><div class="review"><span>Cần kiểm tra</span><strong id="count-review">0</strong></div></div>
+<div class="results-top"><span id="policy">Đang tải mô hình…</span><span>Đếm tự động chỉ gồm ảnh đạt ngưỡng</span></div>
+<div id="cards" class="cards"><div class="empty"><span>◯ □ △ ☆</span><h3>Một bộ hình đang chờ được khám phá</h3><p>Kết quả và độ tin cậy sẽ xuất hiện tại đây.</p></div></div>
+</section></div>
+<footer>SHAPESORT / DAY 18 <span>Một công cụ hỗ trợ giáo viên · Luôn kiểm tra những trường hợp khó</span></footer>
+</main><script src="/app.js"></script>
+</body></html>

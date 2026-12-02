@@ -1,0 +1,122 @@
+[
+  {
+    "threshold": 0.8,
+    "accepted": 574,
+    "coverage": 0.9965277777777778,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.81,
+    "accepted": 573,
+    "coverage": 0.9947916666666666,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.82,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.83,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.84,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.85,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.86,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.87,
+    "accepted": 570,
+    "coverage": 0.9895833333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.88,
+    "accepted": 569,
+    "coverage": 0.9878472222222222,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.89,
+    "accepted": 567,
+    "coverage": 0.984375,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.9,
+    "accepted": 566,
+    "coverage": 0.9826388888888888,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.91,
+    "accepted": 564,
+    "coverage": 0.9791666666666666,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.92,
+    "accepted": 563,
+    "coverage": 0.9774305555555556,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.93,
+    "accepted": 561,
+    "coverage": 0.9739583333333334,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.94,
+    "accepted": 560,
+    "coverage": 0.9722222222222222,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.95,
+    "accepted": 558,
+    "coverage": 0.96875,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.96,
+    "accepted": 553,
+    "coverage": 0.9600694444444444,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.97,
+    "accepted": 548,
+    "coverage": 0.9513888888888888,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.98,
+    "accepted": 538,
+    "coverage": 0.9340277777777778,
+    "accepted_accuracy": 1.0
+  },
+  {
+    "threshold": 0.99,
+    "accepted": 512,
+    "coverage": 0.8888888888888888,
+    "accepted_accuracy": 1.0
+  }
+]

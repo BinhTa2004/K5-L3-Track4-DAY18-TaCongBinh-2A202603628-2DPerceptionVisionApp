@@ -1,0 +1,31 @@
+{
+  "images": 3840,
+  "source_overlap": 0,
+  "duplicate_hashes": 0,
+  "counts": {
+    "train": 2688,
+    "val": 576,
+    "test": 576
+  },
+  "sources": {
+    "train": 28,
+    "val": 6,
+    "test": 6
+  },
+  "manifest_sha256": "35ee3d5e5fde51642e9d245cd495a16b0f88ff8d33c4cbc96087446fb7b1cfc4",
+  "test_review_sheets": [
+    "test-labels-01.jpg",
+    "test-labels-02.jpg",
+    "test-labels-03.jpg",
+    "test-labels-04.jpg",
+    "test-labels-05.jpg",
+    "test-labels-06.jpg",
+    "test-labels-07.jpg",
+    "test-labels-08.jpg",
+    "test-labels-09.jpg",
+    "test-labels-10.jpg",
+    "test-labels-11.jpg",
+    "test-labels-12.jpg"
+  ],
+  "review_status": "Automatic checks passed; visual review is recorded separately."
+}

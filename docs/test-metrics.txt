@@ -1,0 +1,8 @@
+Kết quả test: Accuracy = 0.998264
+Macro-F1 = 0.998264
+Test images = 576; errors = 1
+Threshold = 0.8; coverage = 0.996528
+Accepted accuracy = 1.0
+Checkpoint SHA256 = 5adcf581ffbac27a48103a9d5a7444df4fc9cc24426862dd8b3ff93a6f6a529a
+Frozen before evaluation: 2026-12-02T09:55:45.162987+00:00
+Full per-class metrics, confusion matrix and latency: docs/test-metrics.json

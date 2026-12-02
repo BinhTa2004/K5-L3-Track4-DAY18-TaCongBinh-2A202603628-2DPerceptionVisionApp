@@ -1,0 +1,76 @@
+{
+  "evaluated_at_utc": "2026-12-02T09:55:49.830670+00:00",
+  "test_images": 576,
+  "test_sources": 6,
+  "accuracy": 0.9982638955116272,
+  "macro_f1": 0.998263867957513,
+  "errors": 1,
+  "accepted": 574,
+  "coverage": 0.9965277910232544,
+  "accepted_accuracy": 1.0,
+  "review": 2,
+  "threshold": 0.8,
+  "confusion_matrix": [
+    [
+      143,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      144,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      144,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      144
+    ]
+  ],
+  "per_class": [
+    {
+      "class": "circle",
+      "precision": 1.0,
+      "recall": 0.9930555555555556,
+      "f1": 0.9965156794425087,
+      "support": 144
+    },
+    {
+      "class": "square",
+      "precision": 0.993103448275862,
+      "recall": 1.0,
+      "f1": 0.9965397923875432,
+      "support": 144
+    },
+    {
+      "class": "triangle",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 144
+    },
+    {
+      "class": "star",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 144
+    }
+  ],
+  "latency_p50_ms": 0.9745499999098683,
+  "latency_p95_ms": 1.1859600002480875,
+  "checkpoint_sha256": "5adcf581ffbac27a48103a9d5a7444df4fc9cc24426862dd8b3ff93a6f6a529a",
+  "manifest_sha256": "35ee3d5e5fde51642e9d245cd495a16b0f88ff8d33c4cbc96087446fb7b1cfc4",
+  "selection_frozen_at_utc": "2026-12-02T09:55:45.162987+00:00",
+  "prediction_sha256": "2df0f5cf4423e51ff51c57bb64df1289110c5b17364e1fb0f6948d79e360107d",
+  "torch": "2.6.0+cu124"
+}

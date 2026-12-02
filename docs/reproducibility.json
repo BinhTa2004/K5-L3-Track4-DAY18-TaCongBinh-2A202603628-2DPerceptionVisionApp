@@ -1,0 +1,19 @@
+{
+  "fresh_training_completed": true,
+  "checks": {
+    "accuracy": true,
+    "macro_f1": true,
+    "errors": true,
+    "accepted": true,
+    "coverage": true,
+    "accepted_accuracy": true,
+    "review": true,
+    "threshold": true,
+    "confusion_matrix": true,
+    "checkpoint_sha256": true,
+    "manifest_sha256": true,
+    "prediction_sha256": true
+  },
+  "reproduced_checkpoint_sha256": "5adcf581ffbac27a48103a9d5a7444df4fc9cc24426862dd8b3ff93a6f6a529a",
+  "note": "Rerun used the same predeclared training and validation rule. Test output matches exactly. Timing is hardware/load dependent and is not asserted equal."
+}

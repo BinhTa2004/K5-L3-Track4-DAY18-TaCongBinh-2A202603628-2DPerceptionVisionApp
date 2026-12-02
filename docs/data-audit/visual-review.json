@@ -1,0 +1,22 @@
+{
+  "reviewer": "AI coding assistant, visual inspection; no independent human annotation claimed",
+  "images_reviewed": 576,
+  "sheets_reviewed": [
+    "test-labels-01.jpg",
+    "test-labels-02.jpg",
+    "test-labels-03.jpg",
+    "test-labels-04.jpg",
+    "test-labels-05.jpg",
+    "test-labels-06.jpg",
+    "test-labels-07.jpg",
+    "test-labels-08.jpg",
+    "test-labels-09.jpg",
+    "test-labels-10.jpg",
+    "test-labels-11.jpg",
+    "test-labels-12.jpg"
+  ],
+  "method": "Viewed every tile on all 12 contact sheets, checked geometry against displayed class label.",
+  "mismatches_found": 0,
+  "corrections": [],
+  "limitations": "Synthetic ground truth comes from renderer. An independent human review has not been claimed."
+}

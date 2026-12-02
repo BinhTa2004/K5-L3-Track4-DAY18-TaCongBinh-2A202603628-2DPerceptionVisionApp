@@ -1,0 +1,12 @@
+[
+  {
+    "path": "images/test/s34-circle-11.png",
+    "source": "s34",
+    "true": "circle",
+    "predicted": "square",
+    "confidence": 0.7449279427528381,
+    "accepted": false,
+    "correct": false,
+    "image": "errors/error-01.png"
+  }
+]

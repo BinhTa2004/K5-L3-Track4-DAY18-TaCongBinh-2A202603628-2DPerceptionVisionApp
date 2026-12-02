@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "ready_and_threshold": true,
+    "six_examples_four_counted_two_review": true,
+    "csv_export_matches_decisions": true,
+    "multiple_file_upload": true,
+    "empty_canvas_rejected": true,
+    "drawn_image_processed": true,
+    "bad_inputs_return_errors": true,
+    "mobile_without_horizontal_overflow": true,
+    "no_javascript_exceptions": true
+  },
+  "javascript_errors": [],
+  "browser": "Chromium via Playwright",
+  "url": "http://127.0.0.1:8018"
+}

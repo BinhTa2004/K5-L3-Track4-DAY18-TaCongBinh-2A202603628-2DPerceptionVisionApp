@@ -1,0 +1,38 @@
+[
+  {
+    "name": "circle-mau-ro.png",
+    "path": "dataset/images/test/s34-circle-00.png",
+    "ground_truth": "circle",
+    "scenario": "correct"
+  },
+  {
+    "name": "square-mau-ro.png",
+    "path": "dataset/images/test/s34-square-00.png",
+    "ground_truth": "square",
+    "scenario": "correct"
+  },
+  {
+    "name": "triangle-mau-ro.png",
+    "path": "dataset/images/test/s34-triangle-00.png",
+    "ground_truth": "triangle",
+    "scenario": "correct"
+  },
+  {
+    "name": "star-mau-ro.png",
+    "path": "dataset/images/test/s34-star-00.png",
+    "ground_truth": "star",
+    "scenario": "correct"
+  },
+  {
+    "name": "circle-real_test_error.png",
+    "path": "dataset/images/test/s34-circle-11.png",
+    "ground_truth": "circle",
+    "scenario": "real_test_error"
+  },
+  {
+    "name": "triangle-correct_but_review.png",
+    "path": "dataset/images/test/s35-triangle-08.png",
+    "ground_truth": "triangle",
+    "scenario": "correct_but_review"
+  }
+]

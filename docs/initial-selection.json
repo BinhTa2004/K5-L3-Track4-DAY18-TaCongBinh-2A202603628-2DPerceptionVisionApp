@@ -1,0 +1,47 @@
+{
+  "frozen_at_utc": "2026-12-02T09:52:33.895276+00:00",
+  "model": "ShapeCNN",
+  "chosen_trial": "baseline",
+  "seed": 17,
+  "epochs_per_trial": 12,
+  "selected_epoch": 12,
+  "threshold": 0.0,
+  "threshold_validation": {
+    "threshold": 0.0,
+    "accepted": 576,
+    "coverage": 1.0,
+    "accepted_accuracy": 1.0
+  },
+  "threshold_target_met": true,
+  "target_accepted_accuracy": 0.95,
+  "target_min_coverage": 0.5,
+  "target_raw_accuracy": 0.9,
+  "selection_rule": "Highest val_accuracy; tie-break lower val_loss. Threshold maximizes val coverage subject to accepted_accuracy>=0.95 and coverage>=0.5.",
+  "trials": [
+    {
+      "tag": "baseline",
+      "shift_pixels": 0,
+      "best_epoch": 12,
+      "val_accuracy": 1.0,
+      "val_loss": 0.007105616386979818,
+      "train_s": 38.679071499999964
+    },
+    {
+      "tag": "shift4",
+      "shift_pixels": 4,
+      "best_epoch": 12,
+      "val_accuracy": 1.0,
+      "val_loss": 0.007869218476116657,
+      "train_s": 36.39459660000011
+    }
+  ],
+  "checkpoint_sha256": "5adcf581ffbac27a48103a9d5a7444df4fc9cc24426862dd8b3ff93a6f6a529a",
+  "manifest_sha256": "35ee3d5e5fde51642e9d245cd495a16b0f88ff8d33c4cbc96087446fb7b1cfc4",
+  "train_log_sha256": "7f6b67f5456cd38bd214cb9cfc67e8396f9ec2c90e087d5722d7e5e330f90672",
+  "parameter_count": 141076,
+  "train_images": 2688,
+  "validation_images": 576,
+  "test_used_for_selection": false,
+  "cpu_threads": 4,
+  "torch": "2.6.0+cu124"
+}
